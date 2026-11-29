@@ -9,7 +9,14 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Qiraati',
+      tableOfContents: false,
+      defaultLocale: 'root',
+      locales: {
+        root: { label: 'ไทย', lang: 'th' },
+      },
+      customCss: ['./src/styles/custom.css'],
       description: 'เว็บไซต์ทบทวนบทเรียนกีรออาตี ฝึกอ่านอย่างถูกต้อง ตามหลักสูตรกีรออาตี เพื่อให้ผู้เรียนสามารถอ่านอัลกุรอานได้อย่างถูกต้อง',
+
       sidebar: [
         {
           label: 'หนังสือเรียนกีรอาตี',
