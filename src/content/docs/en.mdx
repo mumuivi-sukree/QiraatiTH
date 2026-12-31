@@ -23,10 +23,31 @@ hero:
 ---
 
 import BookGrid from '../../components/BookGrid_EN.astro';
+import playImg from '../../assets/guide1EN.jpg';
+
 
 ## Welcome to Qiraati Web
 
-**Qiraati Web** is an online learning resource designed to help people learn and improve their Quran reading skills using the **Qiraati (QIRAATI) method**.
+**Qiraati Web** is an online learning resource designed to help people learn and improve their Quran reading skills using the **Qiraati (QIRAATI) method**.Easy to use, with audio to listen and read along.
+<p class="guide-strip">
+  <span>First time here? </span>
+  <a href="/guide-en/">View How to Use</a>
+  <span aria-hidden="true">·</span>
+</p>
+
+<figure class="audio-guide-figure">
+  <img
+    src={playImg.src}
+    width={playImg.width}
+    height={playImg.height}
+    alt="Example of a Qiraati lesson page showing the play button below the Arabic word"
+    loading="lazy"
+    decoding="async"
+  />
+  <figcaption>
+    Each word has a <strong>play button (▶)</strong> underneath—tap to listen and read aloud along with the word shown on screen.
+  </figcaption>
+</figure>
 
 Whether you are a complete beginner, a child learning to read the Quran, or an adult who wants to improve your recitation, this website provides structured lessons and practice materials to support your learning journey.
 
