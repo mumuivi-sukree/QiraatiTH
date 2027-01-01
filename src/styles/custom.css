@@ -54,3 +54,20 @@
     padding-inline-end: var(--sl-nav-pad-x);
   }
 }
+
+.guide-strip a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.8125rem;
+  text-decoration: none;
+}
+
+.guide-icon {
+  flex-shrink: 0;
+}
+
+.guide-lang {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
